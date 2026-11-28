@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=FPGA_I2S_DATA Pin=R151-1
+Removed Pin From Net: NetName=FPGA_I2S_LRCK Pin=R152-1
+Removed Pin From Net: NetName=FPGA_I2S_WCK Pin=R153-1
+Removed Member From Class: ClassName=da12-mb Member=R151
+Removed Member From Class: ClassName=da12-mb Member=R152
+Removed Member From Class: ClassName=da12-mb Member=R153
+Added Pin To Net: NetName=FPGA_I2S_DATA Pin=U1-42
+Added Pin To Net: NetName=FPGA_I2S_LRCK Pin=U1-43
+Added Pin To Net: NetName=FPGA_I2S_WCK Pin=U1-44

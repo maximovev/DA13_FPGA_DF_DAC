@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=CPU_F0 Pin=U1-110
+Added Pin To Net: NetName=CPU_F1 Pin=U1-111
+Added Pin To Net: NetName=CPU_F2 Pin=U1-112
+Added Pin To Net: NetName=CPU_DSD Pin=U1-113
+Added Pin To Net: NetName=CPU_SCALE Pin=U1-114

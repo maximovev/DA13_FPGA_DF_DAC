@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=CPU_I2S_SCK Pin=U1-58
+Removed Pin From Net: NetName=CPU_I2S_DATA Pin=U1-59
+Removed Pin From Net: NetName=CPU_I2S_LRCK Pin=U1-60
+Removed Pin From Net: NetName=CPU_F0 Pin=U1-68
+Removed Pin From Net: NetName=CPU_F1 Pin=U1-69
+Removed Pin From Net: NetName=CPU_F2 Pin=U1-71
+Removed Pin From Net: NetName=CPU_DSD Pin=U1-72
+Added Pin To Net: NetName=CPU_I2S_SCK Pin=U1-98
+Added Pin To Net: NetName=CPU_I2S_DATA Pin=U1-99
+Added Pin To Net: NetName=CPU_I2S_LRCK Pin=U1-100

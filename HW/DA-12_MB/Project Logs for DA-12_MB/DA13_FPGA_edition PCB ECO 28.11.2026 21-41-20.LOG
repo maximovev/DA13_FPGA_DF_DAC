@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=FPGA_I2S_DATA Pin=R151-1
+Removed Pin From Net: NetName=FPGA_I2S_LRCK Pin=R152-1
+Added Pin To Net: NetName=FPGA_I2S_LRCK Pin=R151-1
+Added Pin To Net: NetName=FPGA_I2S_DATA Pin=R152-1
